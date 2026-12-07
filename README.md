@@ -14,10 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-My name is Manny Gonzalez, and I am a third year at the University of Wisconsin - Madison studying Information Science with certificates in Computer Science and Graphic Design!
-- 🔭 I’m currently working on the Odin Project and completing the projects on there!
-- 🌱 I’m currently learning JavaScript, React.JS and React Native!
-- 👯 I’m looking to collaborate on any project that I can practice JavaScript and React, as well as JavaScript Frameworks!
-- 💼 I'm looking for any internship in which I can expand and grow my frontend knowledge with work in UI/UX!
-
-Thank you for visiting my profile! :)
+i build things
